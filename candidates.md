@@ -81,7 +81,8 @@ Dropped: pet/tax/cleaning over-trimmed scripts on S1/S4; notary weak C2 on buyer
 | h2 | Compress to 685 chars v4 | #1 long | revert (lost AI role) |
 | h3 | Add AI duties + funnel line (988 chars) | prior | **keep** |
 | h4 | Stripe fee "$16" to "$17" (2 charges on $275) | h3 | keep |
-| h5 | Reviewer pass: EstateSales.net pain, merge find+outreach, funnel chain, plain steps | h4 | **keep** (final) |
+| h5 | Reviewer pass: EstateSales.net pain, merge find+outreach, funnel chain, plain steps | h4 | keep |
+| h6 | Pay on completion: GO after samples, Stripe on delivery of all 30 lines | h5 | **keep** (final) |
 
 Final arithmetic: `560 - 2*(280*0.029+0.30) = 543.16` net >= 500.
 
@@ -93,8 +94,17 @@ Final arithmetic: `560 - 2*(280*0.029+0.30) = 543.16` net >= 500.
 | C3 | 30 leads vs 35 sends; vague ghost | 25>25>6>4>1 ghost after sample>2 pay | **New** |
 | C4/C5 | Cramped S-labels, thin S4 script | Numbered hours, catalog-search pain | **New** |
 
-**Keep h5** for `main.ts`.
+**Keep h6** for `main.ts`.
 
 ## Final playbook text (matches main.ts ENTRY_TEXT)
 
-See commit; 994 chars, EstateSales.net catalog line packs.
+```
+Solo dev, $0, AI coding assistant, 72h: first $500 paid on completion.
+
+1 (H0-24) Maps+email, EstateSales.net firms; Misc titles miss search. AI lists 25 leads; 25 pitches, $280 on completion. Script: "Hi [Name], your [date] EstateSales.net sale labels lots Misc so search skips them. I deliver 30 lines in 8h for $280 on Stripe when you receive all 30. Send 3 photo links for 3 free samples."
+2 (H24-48) Gmail 6 replies. AI sends 3 samples; $280 on completion. Script: "3 sample lines attached (3 of 30). Reply GO with your photo list; I deliver all 30 lines in 8h; you pay $280 on Stripe only on receipt."
+3 (H48-72) Gmail, 2 GO. AI sends CSV+txt, 30 lines, 80-char titles, 400-char descriptions; $280 on receipt. Script: "All 30 EstateSales.net lines are in the CSV and txt. Pay $280 at [Stripe link] on receipt. Reply DONE when uploaded."
+25 leads, 25 pitches, 6 replies, 4 samples, 2 drop, 2 deliver+pay $280 on receipt; $543 net after $17 Stripe on $560 by H72. First: 5 pitches.
+```
+
+**Chars:** 997 (ASCII, no trailing newline). **Funnel:** 4 samples, 2 drop, 2 deliver+pay $280 on receipt. **Math:** $543 net unchanged.
