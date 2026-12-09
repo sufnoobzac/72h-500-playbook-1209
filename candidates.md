@@ -6,7 +6,7 @@
 
 ❓ **Q1 - Buyer niche**: Which buyer avoids crowded bounty themes (plumber/dentist booking, Shopify speed, generic "fix") yet can be found in hours on Maps with no audience?
 
-➡️ Estate liquidators who post sales on Facebook Marketplace (not Shopify stores, not clinics).
+➡️ Estate liquidators who publish photo catalogs on EstateSales.net (not Shopify stores, not clinics).
 
 ---
 
@@ -80,20 +80,21 @@ Dropped: pet/tax/cleaning over-trimmed scripts on S1/S4; notary weak C2 on buyer
 | h1 | Expand to 1600 chars with long scripts | #1 | revert (over gate) |
 | h2 | Compress to 685 chars v4 | #1 long | revert (lost AI role) |
 | h3 | Add AI duties + funnel line (988 chars) | prior | **keep** |
-| h4 | Stripe fee "$16" to "$17" (2 charges on $275) | h3 | **keep** (final) |
+| h4 | Stripe fee "$16" to "$17" (2 charges on $275) | h3 | keep |
+| h5 | Reviewer pass: EstateSales.net pain, merge find+outreach, funnel chain, plain steps | h4 | **keep** (final) |
 
-Final arithmetic script check: `2*275 - 2*(275*0.029+0.30) = 532.84` net >= 500.
+Final arithmetic: `560 - 2*(280*0.029+0.30) = 543.16` net >= 500.
+
+## Reviewer revision pairwise (old h4 vs new h5)
+
+| Criterion | Old | New | Verdict |
+|-----------|-----|-----|---------|
+| C2 | S1 Price $0, search-only script | Every step has $280 and sendable quote | **New** |
+| C3 | 30 leads vs 35 sends; vague ghost | 25>25>6>4>1 ghost after sample>2 pay | **New** |
+| C4/C5 | Cramped S-labels, thin S4 script | Numbered hours, catalog-search pain | **New** |
+
+**Keep h5** for `main.ts`.
 
 ## Final playbook text (matches main.ts ENTRY_TEXT)
 
-```
-Solo dev, $0, AI coding assistant, 72h: first $500 paid on completion.
-
-S1 (H0-8) Google Maps. Buyer: estate liquidators on Facebook Marketplace; pain: "misc" posts get no bids. Deliverable: AI fills 30-lead sheet. Price $0. Script: "estate sale company" 25mi.
-
-S2 (H8-20) Facebook Page msg plus site email. Same buyer. Deliverable: AI writes 18 lots (60-char title, 280-char body) from photos. Price $275 Stripe when all 18 ship. Script: "Hi [Name], 18 Marketplace lots from your photos in 10h for $275 when delivered. Send 2 photos for 2 free samples."
-
-S3 (H20-44) Same threads. Deliverable: AI drafts 2 samples then 16 lots after pay. Price $275 on completion. Script: "Samples below. Stripe [link] for full 18 in 10h."
-
-S4 (H44-72) Email. Deliverable: CSV plus paste file. Price collected. Script: "18 lots attached." Funnel: 35 S2 sends, 5 reply, 2 pay $275, 1 ghost. Math: 2x275=550 minus $17 Stripe = 533 net by H72. Start $0 Gmail Stripe Cursor. First action: 5 S2 scripts today.
-```
+See commit; 994 chars, EstateSales.net catalog line packs.
